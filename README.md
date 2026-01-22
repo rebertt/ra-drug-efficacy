@@ -6,7 +6,7 @@ To ensure notebook outputs are excluded from Git commits (keeping the repository
 
 ```bash
 pip install nbstripout
-nbstripout --install --attributes .gitattributes
+nbstripout --install
 ```
 
-This will automatically strip notebook cell outputs before each commit while keeping them on your local machine. The `.gitattributes` file configures which files this applies to.
+This will automatically strip notebook cell outputs before each commit while keeping them on your local machine.

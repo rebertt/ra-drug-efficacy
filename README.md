@@ -2,11 +2,12 @@
 
 ## Setup for Collaborators
 
-To ensure notebook outputs are excluded from Git commits (keeping the repository clean), please run these commands after cloning:
+To ensure notebook outputs are excluded from Git commits, please run these commands after cloning:
 
 ```bash
 pip install nbstripout
 nbstripout --install
+git config --local filter.nbstripout.clean "python -m nbstripout --keep-id"
 ```
 
-This will automatically strip notebook cell outputs before each commit while keeping them on your local machine.
+This will automatically strip notebook cell outputs before each commit while keeping them on your local machine and preserving cell IDs.
